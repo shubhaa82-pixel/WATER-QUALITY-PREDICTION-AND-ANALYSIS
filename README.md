@@ -36,11 +36,17 @@ pip install numpy pandas matplotlib seaborn scikit-learn joblib
 Ensure water_potability.csv is in the root directory
 
 This will print data diagnostics, display model comparison metrics, save visualization charts (class_balance.png, correlation_heatmap.png, confusion_matrices.png, feature_importance.png), export water_potability_rf.joblib, and run a sample prediction test.
+
 ⚠️ Limitations & Safety Disclaimer
 ●	No Biological or Heavy Metal Data: This dataset does not measure bacteria (E. coli), viruses, or toxic heavy metals (lead, arsenic).
 ●	Screening Tool Only: Machine learning predictions provide early analytical screening and cannot replace certified laboratory testing for human consumption safety.
+
 👤 Author
+
 ●	Name: [SUBHASHREE CHAINI]
+
 ●	College: [INSTITUTE OF TECHNICAL EDUCATION AND RESEARCH(ITER ,SOA UNIVERSITY)]
-●	AICTE Student ID: [Your AICTE Student ID]
+
+●	AICTE Student ID: [STU694f68dce6f851766811868]
+
 ●	Program: VOIS AICTE Batch 2 (2026–2027) — Introduction to Machine Learning
